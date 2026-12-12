@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Binny: your Trash starts to stink</title>
-<meta name="description" content="A Mac menu bar app. Past a limit you set, the Trash smells, houseflies move in, and a cloth drops on the Dock icon. Empty it and they go.">
-<meta property="og:title" content="Binny: your Trash starts to stink">
-<meta property="og:description" content="A smell, houseflies, and a blanket on the Trash, until you empty it.">
+<title>Binny — when your Trash stinks, houseflies swarm</title>
+<meta name="description" content="Binny is a Mac menu bar app. Past the limit you set, your Trash stinks, houseflies swarm the Dock icon, and a blanket can drop on. Empty the Trash and it all clears. $4.99 once.">
+<meta property="og:title" content="Binny — when your Trash stinks, houseflies swarm">
+<meta property="og:description" content="Past your limit, the Trash stinks and houseflies move in. A blanket can cover the icon. Empty it and they leave.">
 <meta property="og:image" content="https://binny.manivannan.design/og.png">
 <link rel="icon" href="icon.png">
 <link rel="stylesheet" href="studio.css">
@@ -32,35 +32,54 @@
 <div class="canvas">
 <main class="frame">
 
-  <!-- Hero: the pitch, then the live demo -->
   <section class="hero">
-    <span class="badge-pill">
-      <span class="stack">
-        <span style="color:var(--ink-moss)"><svg aria-hidden="true"><use href="#i-wind"/></svg></span>
-        <span style="color:var(--ink-gold)"><svg aria-hidden="true"><use href="#i-bug"/></svg></span>
-        <span style="color:var(--ink-rust)"><svg aria-hidden="true"><use href="#i-blanket"/></svg></span>
-      </span>
-      When the Trash fills up, it stinks.
-    </span>
-    <h1 class="display">Your Trash starts to stink.</h1>
-    <p class="lede">Binny measures the Trash from the menu bar. Past a limit you set, smell rises off the Dock icon. Houseflies and a blanket show up as it gets worse. Drag the blanket, pick a fabric, or empty the Trash and it all clears.</p>
-    <div class="actions"><a class="btn primary" href="https://github.com/Beingmani/Binny-releases/releases/latest/download/Binny.dmg"><svg aria-hidden="true"><use href="#i-apple"/></svg>Download for Mac</a><a class="btn secondary" href="https://buy.polar.sh/polar_cl_EsBoZazoXR7rffiZfmwRTOuIqDNqra67s3FqY3Gbqwt"><svg aria-hidden="true"><use href="#i-key"/></svg>Buy a license</a></div>
-    <p class="fine">$4.99 once · macOS 13 or later · Apple Silicon and Intel · 5 MB</p>
-    <nav class="chips" aria-label="In the app">
-      <a class="chip" href="#how" style="--tint:var(--ink-moss)"><svg aria-hidden="true"><use href="#i-wind"/></svg>It stinks</a>
-      <a class="chip" href="#how" style="--tint:var(--ink-gold)"><svg aria-hidden="true"><use href="#i-bug"/></svg>Houseflies</a>
-      <a class="chip" href="#demo" style="--tint:var(--ink-rust)"><svg aria-hidden="true"><use href="#i-blanket"/></svg>A real blanket</a>
-      <a class="chip" href="#fabrics" style="--tint:var(--ink-indigo)"><svg aria-hidden="true"><use href="#i-layers"/></svg>Eight fabrics</a>
-      <a class="chip" href="#how" style="--tint:var(--ink-slate)"><svg aria-hidden="true"><use href="#i-hand"/></svg>Drag it around</a>
-      <a class="chip" href="#private" style="--tint:var(--ink-rust)"><svg aria-hidden="true"><use href="#i-lock"/></svg>Private</a>
-    </nav>
+    <div class="hero-copy">
+      <h1 class="display">When your Trash passes your limit, it stinks.</h1>
+      <p class="lede">Binny watches from the menu bar. Houseflies swarm the Dock icon, a cloth blanket can drop on the Trash, and emptying it clears the smell and the flies.</p>
+    </div>
 
-    <div class="demo" id="demo">
-      <span class="live"><b></b>Smell, houseflies, and a blanket. Drag it.</span>
+    <div class="visual-story" aria-label="What you see on your Mac">
+      <figure class="visual-panel">
+        <svg viewBox="0 0 120 100" aria-hidden="true" class="visual-svg">
+          <ellipse class="v-floor" cx="60" cy="88" rx="36" ry="3"/>
+          <path class="v-bin" d="M42 40 L44 78 Q44.5 82 49 82 L71 82 Q75.5 82 76 78 L78 40"/>
+          <rect class="v-rim" x="38" y="34" width="44" height="7" rx="3.5"/>
+        </svg>
+        <figcaption>Under your limit</figcaption>
+      </figure>
+      <span class="visual-arrow" aria-hidden="true"><svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
+      <figure class="visual-panel">
+        <svg viewBox="0 0 120 100" aria-hidden="true" class="visual-svg">
+          <ellipse class="v-floor" cx="60" cy="88" rx="36" ry="3"/>
+          <path class="v-bin" d="M42 40 L44 78 Q44.5 82 49 82 L71 82 Q75.5 82 76 78 L78 40"/>
+          <rect class="v-rim" x="38" y="34" width="44" height="7" rx="3.5"/>
+          <path class="v-junk" d="M48 36 Q52 28 58 32 Q64 26 70 30 Q74 34 72 38 Q66 42 54 40 Z"/>
+          <path class="v-junk v-junk-2" d="M54 32 L62 30 L66 36 L58 38 Z"/>
+        </svg>
+        <figcaption>Trash fills up</figcaption>
+      </figure>
+      <span class="visual-arrow" aria-hidden="true"><svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
+      <figure class="visual-panel">
+        <svg viewBox="0 0 120 100" aria-hidden="true" class="visual-svg">
+          <ellipse class="v-floor" cx="60" cy="88" rx="36" ry="3"/>
+          <path class="v-bin" d="M42 40 L44 78 Q44.5 82 49 82 L71 82 Q75.5 82 76 78 L78 40"/>
+          <rect class="v-rim" x="38" y="34" width="44" height="7" rx="3.5"/>
+          <path class="v-junk" d="M48 36 Q52 28 58 32 Q64 26 70 30 Q74 34 72 38 Q66 42 54 40 Z"/>
+          <path class="v-stink" d="M52 22 Q56 14 60 20 Q64 12 68 22 Q64 28 56 26 Z" opacity=".85"/>
+          <path class="v-stink v-stink-2" d="M58 18 Q62 10 66 16 Q62 24 58 20 Z" opacity=".65"/>
+          <g class="v-fly" transform="translate(78,26)"><ellipse rx="2.2" ry="1.4"/><path d="M-4 0 L4 0 M0 -3 L0 3"/></g>
+          <g class="v-fly" transform="translate(38,32)"><ellipse rx="2" ry="1.2"/><path d="M-3.5 0 L3.5 0"/></g>
+          <g class="v-fly" transform="translate(72,38)"><ellipse rx="1.8" ry="1.1"/><path d="M-3 0 L3 0"/></g>
+        </svg>
+        <figcaption>Stink and houseflies</figcaption>
+      </figure>
+    </div>
+
+  <div class="demo" id="demo">
+      <span class="live"><b></b>Live — smell, houseflies, blanket. Drag the cloth.</span>
       <div class="demo-stage">
-        <canvas id="blanket" aria-label="A Trash can with a blanket, smell rising, and houseflies circling. Drag the blanket to move it."></canvas>
-        <img class="fallback" src="hero.webp" alt="A rug draped over the Trash, with smell wisps and flies circling it">
-        <!-- Shown until the real blanket draws its first frame: the bin draws itself, then a blanket drops on and lifts off. -->
+        <canvas id="blanket" aria-label="A Trash can with smell wisps, houseflies circling, and a blanket you can drag."></canvas>
+        <img class="fallback" src="hero.webp" alt="Smell wisps and houseflies around a Trash can with a blanket draped over it">
         <div class="loader" role="status">
           <svg viewBox="0 0 200 150" aria-hidden="true">
             <ellipse class="floor" cx="100" cy="131" rx="52" ry="4"/>
@@ -82,81 +101,95 @@
         <div class="levels" role="group" aria-label="How full the Trash is">
           <button type="button" data-level="tidy" aria-pressed="false" data-blurb="Under your limit. Nothing on the Trash yet.">Tidy</button>
           <button type="button" data-level="covered" aria-pressed="false" data-blurb="Just past your limit. A faint smell rises off the Dock icon.">Covered</button>
-          <button type="button" data-level="lumpy" aria-pressed="false" data-blurb="The smell thickens, flies land, and the blanket lumps up.">Lumpy</button>
+          <button type="button" data-level="lumpy" aria-pressed="false" data-blurb="The smell thickens, houseflies land, and the blanket lumps up.">Lumpy</button>
           <button type="button" data-level="overflowing" aria-pressed="true" data-blurb="A rank smell, flies on the cloth, and junk under the folds.">Overflowing</button>
-          <button type="button" data-level="breathing" aria-pressed="false" data-blurb="Five flies, a heavy smell, and the blanket is moving. Empty the Trash.">Breathing</button>
+          <button type="button" data-level="breathing" aria-pressed="false" data-blurb="Five houseflies, a heavy smell, and the blanket is moving. Empty the Trash.">Breathing</button>
         </div>
         <p class="demo-status" id="demo-status" aria-live="polite">A rank smell, flies on the cloth, and junk under the folds.</p>
         <div class="swatches" role="group" aria-label="Fabric"><button type="button" class="swatch" data-fabric="rug" aria-pressed="true" title="Persian rug"><img src="swatches/rug.png" alt=""><span class="sr-only">Persian rug</span></button><button type="button" class="swatch" data-fabric="tartan" aria-pressed="false" title="Wool tartan"><img src="swatches/tartan.png" alt=""><span class="sr-only">Wool tartan</span></button><button type="button" class="swatch" data-fabric="denim" aria-pressed="false" title="Faded denim"><img src="swatches/denim.png" alt=""><span class="sr-only">Faded denim</span></button><button type="button" class="swatch" data-fabric="corduroy" aria-pressed="false" title="Rust corduroy"><img src="swatches/corduroy.png" alt=""><span class="sr-only">Rust corduroy</span></button><button type="button" class="swatch" data-fabric="quilt" aria-pressed="false" title="Patchwork quilt"><img src="swatches/quilt.png" alt=""><span class="sr-only">Patchwork quilt</span></button><button type="button" class="swatch" data-fabric="silk" aria-pressed="false" title="Emerald silk"><img src="swatches/silk.png" alt=""><span class="sr-only">Emerald silk</span></button><button type="button" class="swatch" data-fabric="flannel" aria-pressed="false" title="Buffalo-check flannel"><img src="swatches/flannel.png" alt=""><span class="sr-only">Buffalo-check flannel</span></button><button type="button" class="swatch" data-fabric="serape" aria-pressed="false" title="Striped serape"><img src="swatches/serape.png" alt=""><span class="sr-only">Striped serape</span></button></div>
       </div>
     </div>
+
+    <div class="hero-cta">
+      <div class="actions"><a class="btn primary" href="https://github.com/Beingmani/Binny-releases/releases/latest/download/Binny.dmg"><svg aria-hidden="true"><use href="#i-apple"/></svg>Download for Mac</a><a class="btn secondary" href="https://buy.polar.sh/polar_cl_EsBoZazoXR7rffiZfmwRTOuIqDNqra67s3FqY3Gbqwt"><svg aria-hidden="true"><use href="#i-key"/></svg>Buy a license</a></div>
+      <p class="fine">$4.99 once · macOS 13 or later · Apple Silicon and Intel · 5 MB</p>
+    </div>
+
+    <nav class="chips chips--quiet" aria-label="More on this page">
+      <a class="chip" href="#how" style="--tint:var(--ink-moss)"><svg aria-hidden="true"><use href="#i-wind"/></svg>Smell</a>
+      <a class="chip" href="#how" style="--tint:var(--ink-gold)"><svg aria-hidden="true"><use href="#i-bug"/></svg>Houseflies</a>
+      <a class="chip" href="#how" style="--tint:var(--ink-rust)"><svg aria-hidden="true"><use href="#i-blanket"/></svg>Blanket</a>
+      <a class="chip" href="#fabrics" style="--tint:var(--ink-indigo)"><svg aria-hidden="true"><use href="#i-layers"/></svg>Eight fabrics</a>
+      <a class="chip" href="#using" style="--tint:var(--ink-slate)"><svg aria-hidden="true"><use href="#i-bar"/></svg>Menu bar</a>
+      <a class="chip" href="#private" style="--tint:var(--ink-rust)"><svg aria-hidden="true"><use href="#i-lock"/></svg>Privacy</a>
+    </nav>
   </section>
 
-  <!-- How it works -->
   <section class="block" id="how"><div class="inner">
     <div class="section-head">
-      <div><span class="kicker">How it works</span><h2>The Trash fills. The Dock icon starts to stink.</h2>
-        <p class="sub">Binny watches it from the menu bar. Past a size or item count you choose, smell rises off the icon. Houseflies and a blanket show up as it gets worse. Empty the Trash and they clear.</p></div>
+      <div><span class="kicker">What happens</span><h2>From a full Trash back to quiet.</h2></div>
     </div>
+    <ol class="story-steps">
+      <li><span class="step-n">1</span><span class="step-t">Trash passes your limit</span><span class="step-d">Binny measures size or item count from the menu bar.</span></li>
+      <li><span class="step-n">2</span><span class="step-t">It stinks</span><span class="step-d">Smell wisps rise off the Dock icon and thicken as it fills.</span></li>
+      <li><span class="step-n">3</span><span class="step-t">Houseflies arrive</span><span class="step-d">They loop, land and groom; up to five on a full can.</span></li>
+      <li><span class="step-n">4</span><span class="step-t">A blanket can drop on</span><span class="step-d">Cloth physics drapes it over the icon; it grows and lumps as you delete more.</span></li>
+      <li><span class="step-n">5</span><span class="step-t">Empty it and they leave</span><span class="step-d">The smell, the flies and the blanket clear when the Trash is empty.</span></li>
+    </ol>
     <div class="cards">
       <div class="card"><span class="icon" style="--tint:var(--ink-moss)"><svg aria-hidden="true"><use href="#i-wind"/></svg></span>
-        <h3>Smell</h3><p>Wisps rise the moment the Trash passes your limit, and they thicken as it fills. Drag the blanket off and they pour straight out of the can.</p></div>
+        <h3>Smell</h3><p>Wisps rise the moment the Trash passes your limit. Drag the blanket off and they pour out of the open can.</p></div>
       <div class="card"><span class="icon" style="--tint:var(--ink-gold)"><svg aria-hidden="true"><use href="#i-bug"/></svg></span>
-        <h3>Houseflies</h3><p>The first one shows up once the smell sets in. More arrive as the Trash fills. A full can draws five. They loop, land, walk and clean their wings. Point at the Trash and they scatter.</p></div>
+        <h3>Houseflies</h3><p>The first one shows once the smell sets in. More arrive as it fills; five on a full Trash. They scatter when you point at the icon.</p></div>
       <div class="card"><span class="icon" style="--tint:var(--ink-rust)"><svg aria-hidden="true"><use href="#i-blanket"/></svg></span>
-        <h3>Blanket</h3><p>A cloth drops on the icon as mess builds. It grows and lumps as you delete more, and near the top it breathes. Point at it and a corner lifts. Drag it along the Dock, or right-click it and it floats back.</p></div>
+        <h3>Blanket</h3><p>A cloth drops on the icon as mess builds. Drag it along the Dock, or right-click and it floats back over the Trash.</p></div>
     </div>
-    <p class="note"><b>Simulated</b>The cloth is physics, not an animation, so it falls and folds differently every time. Once it settles, it stops using your CPU.</p>
+    <p class="note"><b>Simulated</b>The cloth is physics, not an animation. Once it settles, it stops using your CPU.</p>
   </div></section>
 
-  <!-- Using it -->
   <section class="block tinted" id="using"><div class="inner">
     <div class="section-head">
-      <div><span class="kicker">In the menu bar</span><h2>Everything is one click away.</h2></div>
-      <a class="more" href="support/">Read the help <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <div><span class="kicker">Menu bar</span><h2>Limit, panel, drag.</h2>
+        <p class="sub">Set the threshold from 100 MB to 10 GB or by item count. Open the panel for Empty Trash and fabric picks. Each effect has its own switch.</p></div>
+      <a class="more" href="support/">Help <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
     </div>
     <div class="cards">
       <div class="card"><span class="icon" style="--tint:var(--ink-indigo)"><svg aria-hidden="true"><use href="#i-bar"/></svg></span>
-        <h3>The panel</h3><p>Click the menu bar icon for how full the Trash is, the can with its smell, flies and blanket, and Open Trash, Put Blanket Back and Empty Trash.</p></div>
+        <h3>Panel</h3><p>How full the Trash is, the can with smell, flies and blanket, plus Open Trash and Empty Trash.</p></div>
       <div class="card"><span class="icon" style="--tint:var(--ink-rust)"><svg aria-hidden="true"><use href="#i-click"/></svg></span>
-        <h3>Quick actions</h3><p>Right-click the menu bar icon to put the blanket back, empty the Trash or check for updates.</p></div>
+        <h3>Quick actions</h3><p>Right-click the menu bar icon to put the blanket back or empty the Trash.</p></div>
       <div class="card"><span class="icon" style="--tint:var(--ink-gold)"><svg aria-hidden="true"><use href="#i-finder"/></svg></span>
-        <h3>Click through</h3><p>Click the blanket and the Trash opens, as if you clicked the icon underneath.</p></div>
-      <div class="card"><span class="icon" style="--tint:var(--ink-moss)"><svg aria-hidden="true"><use href="#i-sparkle"/></svg></span>
-        <h3>Your rules</h3><p>Set the limit by size, from 100 MB to 10 GB, or by how many items are in there. The smell, the flies and the blanket each have a switch, and you can set the fly size.</p></div>
+        <h3>Click through</h3><p>Click the blanket on the Dock and the Trash opens underneath.</p></div>
     </div>
   </div></section>
 
-  <!-- Fabrics -->
   <section class="block" id="fabrics"><div class="inner">
     <div class="section-head">
-      <div><span class="kicker">Eight fabrics</span><h2>Each one hangs its own way.</h2>
-        <p class="sub">Silk floats down in fine folds, and a quilt drops heavy and stiff. Pick one and it goes on the bin above.</p></div>
+      <div><span class="kicker">Eight fabrics</span><h2>Pick how it hangs.</h2>
+        <p class="sub">Silk, tartan, denim, corduroy, quilt, flannel, serape and more. Click one below or on the demo above.</p></div>
     </div>
     <div class="cards fabrics"><button type="button" class="card fabric" data-fabric="rug"><img src="swatches/rug.png" alt="" loading="lazy"><h3>Persian rug</h3><p>Heavy wool with a woven border. Drops with weight and holds big folds.</p><span class="card-link">Put it on the bin <svg aria-hidden="true"><use href="#i-arrow"/></svg></span></button><button type="button" class="card fabric" data-fabric="tartan"><img src="swatches/tartan.png" alt="" loading="lazy"><h3>Wool tartan</h3><p>Soft and loose, in easy, rounded folds.</p><span class="card-link">Put it on the bin <svg aria-hidden="true"><use href="#i-arrow"/></svg></span></button><button type="button" class="card fabric" data-fabric="denim"><img src="swatches/denim.png" alt="" loading="lazy"><h3>Faded denim</h3><p>Stonewashed indigo with orange topstitching. Stiff, chunky folds.</p><span class="card-link">Put it on the bin <svg aria-hidden="true"><use href="#i-arrow"/></svg></span></button><button type="button" class="card fabric" data-fabric="corduroy"><img src="swatches/corduroy.png" alt="" loading="lazy"><h3>Rust corduroy</h3><p>Ribs that catch the light, even deep in the folds.</p><span class="card-link">Put it on the bin <svg aria-hidden="true"><use href="#i-arrow"/></svg></span></button><button type="button" class="card fabric" data-fabric="quilt"><img src="swatches/quilt.png" alt="" loading="lazy"><h3>Patchwork quilt</h3><p>Thick and stuffed. Drops heavy and stays stiff.</p><span class="card-link">Put it on the bin <svg aria-hidden="true"><use href="#i-arrow"/></svg></span></button><button type="button" class="card fabric" data-fabric="silk"><img src="swatches/silk.png" alt="" loading="lazy"><h3>Emerald silk</h3><p>Light and glossy. Floats down in fine ripples.</p><span class="card-link">Put it on the bin <svg aria-hidden="true"><use href="#i-arrow"/></svg></span></button><button type="button" class="card fabric" data-fabric="flannel"><img src="swatches/flannel.png" alt="" loading="lazy"><h3>Buffalo-check flannel</h3><p>Brushed cotton in red and black. Soft and floppy.</p><span class="card-link">Put it on the bin <svg aria-hidden="true"><use href="#i-arrow"/></svg></span></button><button type="button" class="card fabric" data-fabric="serape"><img src="swatches/serape.png" alt="" loading="lazy"><h3>Striped serape</h3><p>Bright woven stripes with a mid-weight drape.</p><span class="card-link">Put it on the bin <svg aria-hidden="true"><use href="#i-arrow"/></svg></span></button></div>
   </div></section>
 
-  <!-- Privacy and updates -->
   <section class="block tinted" id="private"><div class="inner">
     <div class="section-head">
-      <div><span class="kicker">Private by design</span><h2>It measures the Trash. That's all.</h2></div>
-      <a class="more" href="privacy/">Read the Privacy Policy <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <div><span class="kicker">Private</span><h2>It measures the Trash. That's all.</h2></div>
+      <a class="more" href="privacy/">Privacy Policy <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
     </div>
     <div class="cards three">
       <div class="card"><span class="icon" style="--tint:var(--ink-indigo)"><svg aria-hidden="true"><use href="#i-eyeoff"/></svg></span>
-        <h3>Never opens your files</h3><p>Binny adds up the size of the Trash. It never reads, uploads or deletes a file on its own.</p></div>
+        <h3>Never opens your files</h3><p>Binny adds up Trash size. It never reads, uploads or deletes files on its own.</p></div>
       <div class="card"><span class="icon" style="--tint:var(--ink-rust)"><svg aria-hidden="true"><use href="#i-box"/></svg></span>
         <h3>No account, no analytics</h3><p>Nothing to sign up for, nothing tracked, nothing sold.</p></div>
       <div class="card"><span class="icon" style="--tint:var(--ink-moss)"><svg aria-hidden="true"><use href="#i-refresh"/></svg></span>
-        <h3>Updates itself</h3><p>New versions download in the background, signed by Apple. Restart when the panel says so.</p></div>
+        <h3>Updates itself</h3><p>New versions download in the background. Restart when the panel says so.</p></div>
     </div>
     <div class="perms">
-      <div class="perm"><span class="icon" style="--tint:var(--ink-gold)"><svg aria-hidden="true"><use href="#i-accessibility"/></svg></span><div><strong>Accessibility</strong><span>Finds the Trash icon in your Dock, so the smell, the flies and the blanket sit on it.</span></div></div>
-      <div class="perm"><span class="icon" style="--tint:var(--ink-slate)"><svg aria-hidden="true"><use href="#i-drive"/></svg></span><div><strong>Full Disk Access</strong><span>Measures how big the Trash is. Without it, Binny counts items instead.</span></div></div>
+      <div class="perm"><span class="icon" style="--tint:var(--ink-gold)"><svg aria-hidden="true"><use href="#i-accessibility"/></svg></span><div><strong>Accessibility</strong><span>Finds the Trash icon so smell, flies and the blanket sit on it.</span></div></div>
+      <div class="perm"><span class="icon" style="--tint:var(--ink-slate)"><svg aria-hidden="true"><use href="#i-drive"/></svg></span><div><strong>Full Disk Access</strong><span>Measures Trash size. Without it, Binny counts items instead.</span></div></div>
     </div>
   </div></section>
 
-  <!-- Questions -->
   <section class="block narrow" id="faq"><div class="inner">
     <div class="section-head">
       <div><span class="kicker">Questions</span><h2>Before you ask.</h2></div>
@@ -173,7 +206,7 @@
       <details><summary>How do I uninstall it?</summary><p>Quit it from the menu bar icon and drag Binny from Applications to the Trash. Then it starts to stink too.</p></details>
     </div>
     <div class="cta-strip">
-      <p><strong>Put it on your Dock.</strong> $4.99 once, refundable for 7 days. No subscription, no ads. <a href="https://github.com/Beingmani/Binny-releases/releases">See every release</a>.</p>
+      <p><strong>Download Binny.</strong> $4.99 once, refundable for 7 days. No subscription, no ads. <a href="https://github.com/Beingmani/Binny-releases/releases">See every release</a>.</p>
       <div class="actions"><a class="btn primary" href="https://github.com/Beingmani/Binny-releases/releases/latest/download/Binny.dmg"><svg aria-hidden="true"><use href="#i-apple"/></svg>Download for Mac</a><a class="btn secondary" href="https://buy.polar.sh/polar_cl_EsBoZazoXR7rffiZfmwRTOuIqDNqra67s3FqY3Gbqwt"><svg aria-hidden="true"><use href="#i-key"/></svg>Buy a license</a></div>
     </div>
   </div></section>
@@ -184,7 +217,7 @@
 <footer class="site">
   <nav class="cols" aria-label="Site"><div><span class="kicker">App</span><ul><li><a href="#demo"><span class="thumb" style="--tint:var(--ink-rust)"><svg aria-hidden="true"><use href="#i-hand"/></svg></span>Try it</a></li><li><a href="#how"><span class="thumb" style="--tint:var(--ink-gold)"><svg aria-hidden="true"><use href="#i-star"/></svg></span>How it works</a></li><li><a href="#fabrics"><span class="thumb" style="--tint:var(--ink-indigo)"><svg aria-hidden="true"><use href="#i-layers"/></svg></span>Fabrics</a></li><li><a href="https://github.com/Beingmani/Binny-releases/releases/latest/download/Binny.dmg"><span class="thumb" style="--tint:var(--ink-moss)"><svg aria-hidden="true"><use href="#i-download"/></svg></span>Download</a></li><li><a href="https://buy.polar.sh/polar_cl_EsBoZazoXR7rffiZfmwRTOuIqDNqra67s3FqY3Gbqwt"><span class="thumb" style="--tint:var(--ink-rust)"><svg aria-hidden="true"><use href="#i-key"/></svg></span>Buy a license</a></li></ul></div><div><span class="kicker">Help</span><ul><li><a href="support/"><span class="thumb" style="--tint:var(--accent)"><svg aria-hidden="true"><use href="#i-help"/></svg></span>Support</a></li><li><a href="https://github.com/Beingmani/Binny-releases/issues/new/choose"><span class="thumb" style="--tint:var(--ink-rust)"><svg aria-hidden="true"><use href="#i-bug"/></svg></span>Report a bug</a></li><li><a href="mailto:Vannan3926@gmail.com"><span class="thumb" style="--tint:var(--ink-indigo)"><svg aria-hidden="true"><use href="#i-mail"/></svg></span>Vannan3926@gmail.com</a></li></ul></div><div><span class="kicker">Legal</span><ul><li><a href="privacy/"><span class="thumb" style="--tint:var(--accent)"><svg aria-hidden="true"><use href="#i-shield"/></svg></span>Privacy Policy</a></li><li><a href="terms/"><span class="thumb" style="--tint:var(--ink-slate)"><svg aria-hidden="true"><use href="#i-file"/></svg></span>Terms of Use</a></li></ul></div><div><span class="kicker">More apps</span><ul><li><a href="https://beingmani.github.io/Overlap-releases/"><span class="thumb" style="--tint:var(--t-blue)"><svg aria-hidden="true"><use href="#i-globe"/></svg></span>Overlap</a></li><li><a href="https://beingmani.github.io/Pulse-releases/"><span class="thumb" style="--tint:var(--t-red)"><svg aria-hidden="true"><use href="#i-pen"/></svg></span>Pulse</a></li></ul></div></nav>
   <div class="bar">
-    <div class="left"><a class="brand" href="./"><img src="icon.png" alt="">Binny</a><span class="tagline">Smell, flies, and a blanket for your Trash</span></div>
+    <div class="left"><a class="brand" href="./"><img src="icon.png" alt="">Binny</a><span class="tagline">When your Trash stinks, houseflies swarm</span></div>
     <nav aria-label="Legal"><a href="privacy/">Privacy</a><a href="terms/">Terms</a><a href="support/">Support</a><span class="meta">© 2026</span></nav>
   </div>
 </footer>
