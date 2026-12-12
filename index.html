@@ -6,7 +6,7 @@
 <title>Binny — when your Trash stinks, houseflies swarm</title>
 <meta name="description" content="Binny is a Mac menu bar app. Past the limit you set, your Trash stinks, houseflies swarm the Dock icon, and a blanket can drop on. Empty the Trash and it all clears. $4.99 once.">
 <meta property="og:title" content="Binny — when your Trash stinks, houseflies swarm">
-<meta property="og:description" content="Past your limit, the Trash stinks and houseflies move in. A blanket can cover the icon. Empty it and they leave.">
+<meta property="og:description" content="Past your limit, the Trash stinks and houseflies swarm the Dock icon. Try the live demo, then download.">
 <meta property="og:image" content="https://binny.manivannan.design/og.png">
 <link rel="icon" href="icon.png">
 <link rel="stylesheet" href="studio.css">
@@ -38,44 +38,73 @@
       <p class="lede">Binny watches from the menu bar. Houseflies swarm the Dock icon, a cloth blanket can drop on the Trash, and emptying it clears the smell and the flies.</p>
     </div>
 
-    <div class="visual-story" aria-label="What you see on your Mac">
-      <figure class="visual-panel">
-        <svg viewBox="0 0 120 100" aria-hidden="true" class="visual-svg">
-          <ellipse class="v-floor" cx="60" cy="88" rx="36" ry="3"/>
-          <path class="v-bin" d="M42 40 L44 78 Q44.5 82 49 82 L71 82 Q75.5 82 76 78 L78 40"/>
-          <rect class="v-rim" x="38" y="34" width="44" height="7" rx="3.5"/>
-        </svg>
-        <figcaption>Under your limit</figcaption>
-      </figure>
-      <span class="visual-arrow" aria-hidden="true"><svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
-      <figure class="visual-panel">
-        <svg viewBox="0 0 120 100" aria-hidden="true" class="visual-svg">
-          <ellipse class="v-floor" cx="60" cy="88" rx="36" ry="3"/>
-          <path class="v-bin" d="M42 40 L44 78 Q44.5 82 49 82 L71 82 Q75.5 82 76 78 L78 40"/>
-          <rect class="v-rim" x="38" y="34" width="44" height="7" rx="3.5"/>
-          <path class="v-junk" d="M48 36 Q52 28 58 32 Q64 26 70 30 Q74 34 72 38 Q66 42 54 40 Z"/>
-          <path class="v-junk v-junk-2" d="M54 32 L62 30 L66 36 L58 38 Z"/>
-        </svg>
-        <figcaption>Trash fills up</figcaption>
-      </figure>
-      <span class="visual-arrow" aria-hidden="true"><svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
-      <figure class="visual-panel">
-        <svg viewBox="0 0 120 100" aria-hidden="true" class="visual-svg">
-          <ellipse class="v-floor" cx="60" cy="88" rx="36" ry="3"/>
-          <path class="v-bin" d="M42 40 L44 78 Q44.5 82 49 82 L71 82 Q75.5 82 76 78 L78 40"/>
-          <rect class="v-rim" x="38" y="34" width="44" height="7" rx="3.5"/>
-          <path class="v-junk" d="M48 36 Q52 28 58 32 Q64 26 70 30 Q74 34 72 38 Q66 42 54 40 Z"/>
-          <path class="v-stink" d="M52 22 Q56 14 60 20 Q64 12 68 22 Q64 28 56 26 Z" opacity=".85"/>
-          <path class="v-stink v-stink-2" d="M58 18 Q62 10 66 16 Q62 24 58 20 Z" opacity=".65"/>
-          <g class="v-fly" transform="translate(78,26)"><ellipse rx="2.2" ry="1.4"/><path d="M-4 0 L4 0 M0 -3 L0 3"/></g>
-          <g class="v-fly" transform="translate(38,32)"><ellipse rx="2" ry="1.2"/><path d="M-3.5 0 L3.5 0"/></g>
-          <g class="v-fly" transform="translate(72,38)"><ellipse rx="1.8" ry="1.1"/><path d="M-3 0 L3 0"/></g>
-        </svg>
-        <figcaption>Stink and houseflies</figcaption>
-      </figure>
+    <div class="visual-story" id="story-at-a-glance">
+      <div class="visual-story-main" aria-label="How the Trash changes as it fills">
+        <figure class="visual-panel">
+          <svg viewBox="0 0 120 100" aria-hidden="true" class="visual-svg">
+            <ellipse class="v-floor" cx="60" cy="88" rx="36" ry="3"/>
+            <path class="v-bin" d="M42 40 L44 78 Q44.5 82 49 82 L71 82 Q75.5 82 76 78 L78 40"/>
+            <rect class="v-rim" x="38" y="34" width="44" height="7" rx="3.5"/>
+            <path class="v-ribs" d="M50 48 V74 M60 48 V74 M70 48 V74"/>
+          </svg>
+          <figcaption>Under your limit</figcaption>
+        </figure>
+        <span class="visual-arrow" aria-hidden="true"><svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
+        <figure class="visual-panel">
+          <svg viewBox="0 0 120 100" aria-hidden="true" class="visual-svg">
+            <ellipse class="v-floor" cx="60" cy="88" rx="36" ry="3"/>
+            <path class="v-bin" d="M42 40 L44 78 Q44.5 82 49 82 L71 82 Q75.5 82 76 78 L78 40"/>
+            <rect class="v-rim" x="38" y="34" width="44" height="7" rx="3.5"/>
+            <path class="v-ribs" d="M50 48 V74 M60 48 V74 M70 48 V74"/>
+            <path class="v-junk" d="M48 52 L56 46 L64 54 L60 66 L50 64 Z"/>
+            <rect class="v-junk-box" x="62" y="48" width="9" height="12" rx="1" transform="rotate(10 66.5 54)"/>
+            <path class="v-spill" d="M36 32 Q60 22 84 32"/>
+          </svg>
+          <figcaption>Past your limit</figcaption>
+        </figure>
+        <span class="visual-arrow" aria-hidden="true"><svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
+        <figure class="visual-panel visual-panel--peak">
+          <svg viewBox="0 0 120 100" aria-hidden="true" class="visual-svg">
+            <ellipse class="v-floor" cx="60" cy="88" rx="36" ry="3"/>
+            <path class="v-bin" d="M42 40 L44 78 Q44.5 82 49 82 L71 82 Q75.5 82 76 78 L78 40"/>
+            <rect class="v-rim" x="38" y="34" width="44" height="7" rx="3.5"/>
+            <path class="v-junk" d="M48 52 L56 46 L64 54 L60 66 L50 64 Z"/>
+            <path class="v-cloth" d="M34 86 C38 64 42 50 46 44 C50 38 70 38 74 44 C78 50 82 64 86 86 C76 82 68 88 60 84 C52 88 44 82 34 86 Z"/>
+            <path class="v-wisp" d="M52 20 Q56 30 52 38"/>
+            <path class="v-wisp" d="M60 14 Q66 26 60 36"/>
+            <path class="v-wisp" d="M68 22 Q72 32 68 40"/>
+            <g class="v-fly" transform="translate(78 24)"><ellipse rx="2.2" ry="1.4"/><path d="M-4 -1 L-7 -3 M4 -1 L7 -3 M-4 1 L-6 3 M4 1 L6 3"/></g>
+            <g class="v-fly" transform="translate(36 30)"><ellipse rx="2" ry="1.2"/><path d="M-3.5 -1 L-6 -2.5 M3.5 -1 L6 -2.5 M-3.5 1 L-5.5 2.5 M3.5 1 L5.5 2.5"/></g>
+            <g class="v-fly" transform="translate(70 40)"><ellipse rx="1.8" ry="1.1"/><path d="M-3 -1 L-5.5 -2.5 M3 -1 L5.5 -2.5"/></g>
+          </svg>
+          <figcaption>Stink and houseflies</figcaption>
+        </figure>
+      </div>
+      <aside class="dock-story" aria-label="Where Binny shows it on your Mac">
+        <p class="dock-story-label">On your Dock</p>
+        <div class="dock-chrome">
+          <div class="dock-menubar">
+            <span class="dock-menubar-binny" title="Binny in the menu bar"></span>
+          </div>
+          <div class="dock-bar">
+            <div class="dock-trash">
+              <svg viewBox="0 0 40 48" class="dock-trash-svg" aria-hidden="true">
+                <path class="dt-body" d="M12 18 L13 38 Q13.5 42 17 42 L23 42 Q26.5 42 27 38 L28 18"/>
+                <rect class="dt-rim" x="10" y="14" width="20" height="4" rx="2"/>
+                <path class="dt-cloth" d="M6 40 C8 30 10 22 12 18 C14 14 26 14 28 18 C30 22 32 30 34 40 C30 38 26 42 20 40 C14 42 10 38 6 40 Z"/>
+              </svg>
+              <span class="dock-wisp" aria-hidden="true"></span>
+              <span class="dock-fly dock-fly--1" aria-hidden="true"></span>
+              <span class="dock-fly dock-fly--2" aria-hidden="true"></span>
+              <span class="dock-fly dock-fly--3" aria-hidden="true"></span>
+            </div>
+          </div>
+        </div>
+        <p class="dock-note">Binny layers smell, houseflies and a blanket on this Dock icon.</p>
+      </aside>
     </div>
 
-  <div class="demo" id="demo">
+    <div class="demo" id="demo">
       <span class="live"><b></b>Live — smell, houseflies, blanket. Drag the cloth.</span>
       <div class="demo-stage">
         <canvas id="blanket" aria-label="A Trash can with smell wisps, houseflies circling, and a blanket you can drag."></canvas>
